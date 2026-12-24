@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sport_primary">#1565C0</color>
+    <color name="sport_primary_dark">#0D47A1</color>
+    <color name="sport_on_primary">#FFFFFF</color>
+    <color name="sport_surface">#F5F7FA</color>
+    <color name="sport_on_surface">#1C2536</color>
+    <color name="sport_accent">#FF6D00</color>
+    <color name="sport_record">#D50000</color>
+    <color name="sport_card_bg">#E3F2FD</color>
+</resources>

@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="16dp">
+
+        <!-- Шапка (FrameLayout) -->
+        <FrameLayout
+            android:id="@+id/frameLayout"
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageView
+                android:id="@+id/imageCover"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:srcCompat="@color/sport_primary" />
+
+            <ImageView
+                android:id="@+id/imageLogo"
+                android:layout_width="72dp"
+                android:layout_height="72dp"
+                android:layout_gravity="center"
+                app:srcCompat="@mipmap/ic_launcher" />
+        </FrameLayout>
+
+        <!-- Горизонтальный LinearLayout для категорий -->
+        <LinearLayout
+            android:id="@+id/categoriesContainer"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/frameLayout">
+
+            <TextView
+                android:id="@+id/tabChest"
+                style="@style/CategoryTab"
+                android:layout_weight="1"
+                android:text="@string/cat_chest" />
+
+            <TextView
+                android:id="@+id/tabBack"
+                style="@style/CategoryTab"
+                android:layout_weight="1"
+                android:text="@string/cat_back" />
+
+            <TextView
+                android:id="@+id/tabLegs"
+                style="@style/CategoryTab"
+                android:layout_weight="1"
+                android:text="@string/cat_legs" />
+        </LinearLayout>
+
+        <!-- Дата тренировки -->
+        <TextView
+            android:id="@+id/tvWorkoutDate"
+            style="@style/DateTitle"
+            android:text="@string/workout_date"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/categoriesContainer" />
+
+        <LinearLayout
+            android:id="@+id/exercisesContainer"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="12dp"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:theme="@style/Theme.WorkoutCardOverlay"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvWorkoutDate">
+
+            <TextView
+                android:id="@+id/ex1"
+                style="@style/ExerciseName"
+                android:text="@string/ex_1" />
+
+            <TextView
+                android:id="@+id/details1"
+                style="@style/ExerciseDetails"
+                android:text="@string/details_1" />
+
+            <TextView
+                android:id="@+id/ex2"
+                style="@style/ExerciseName"
+                android:text="@string/ex_2" />
+
+            <TextView
+                android:id="@+id/details2"
+                style="@style/ExerciseDetails"
+                android:text="@string/details_2" />
+
+            <TextView
+                android:id="@+id/ex3"
+                style="@style/ExerciseName"
+                android:text="@string/ex_3" />
+
+            <TextView
+                android:id="@+id/details3"
+                style="@style/ExerciseDetails.Record"
+                android:text="@string/details_3" />
+        </LinearLayout>
+
+
+        <GridLayout
+            android:id="@+id/gridLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:columnCount="3"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/exercisesContainer">
+
+            <ImageView
+                style="@style/ExercisePhoto"
+                app:srcCompat="@android:drawable/ic_menu_compass" />
+
+            <ImageView
+                style="@style/ExercisePhoto"
+                app:srcCompat="@android:drawable/ic_menu_myplaces" />
+
+            <ImageView
+                style="@style/ExercisePhoto"
+                app:srcCompat="@android:drawable/ic_menu_today" />
+
+            <ImageView
+                style="@style/ExercisePhoto"
+                app:srcCompat="@android:drawable/ic_menu_recent_history" />
+
+            <ImageView
+                style="@style/ExercisePhoto"
+                app:srcCompat="@android:drawable/ic_menu_sort_by_size" />
+
+            <ImageView
+                style="@style/ExercisePhoto"
+                app:srcCompat="@android:drawable/ic_menu_agenda" />
+        </GridLayout>
+
+
+        <LinearLayout
+            android:id="@+id/buttonsContainer"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal"
+            android:paddingHorizontal="8dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/gridLayout">
+
+            <Button
+                android:id="@+id/btnShare"
+                style="@style/WorkoutButton"
+                android:layout_weight="1"
+                android:text="@string/btn_share" />
+
+            <Button
+                android:id="@+id/btnExport"
+                style="@style/WorkoutButton"
+                android:layout_weight="1"
+                android:text="@string/btn_export" />
+
+            <Button
+                android:id="@+id/btnAbout"
+                style="@style/WorkoutButton"
+                android:layout_weight="1"
+                android:text="@string/btn_about" />
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

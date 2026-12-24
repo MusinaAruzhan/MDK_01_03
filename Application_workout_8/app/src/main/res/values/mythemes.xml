@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.WorkoutDiary" parent="Theme.AppCompat.Light">
+        <item name="colorPrimary">@color/sport_primary</item>
+        <item name="colorPrimaryDark">@color/sport_primary_dark</item>
+        <item name="colorAccent">@color/sport_accent</item>
+        <item name="android:windowBackground">@color/sport_surface</item>
+        <item name="android:textColorPrimary">@color/sport_on_surface</item>
+    </style>
+
+    <style name="Theme.WorkoutCardOverlay" parent="ThemeOverlay.AppCompat.Light">
+        <item name="android:background">@color/sport_card_bg</item>
+        <item name="android:textColorPrimary">@color/sport_primary_dark</item>
+    </style>
+</resources>

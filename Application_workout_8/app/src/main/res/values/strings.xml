@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">Дневник тренировок</string>
+
+    <string name="cat_chest">Грудь</string>
+    <string name="cat_back">Спина</string>
+    <string name="cat_legs">Ноги</string>
+
+    <string name="workout_date">Дата тренировки: 24.12.2026</string>
+
+    <string name="ex_1">Жим штанги лежа</string>
+    <string name="details_1">4 подхода * 10 повторений | Вес: 80 кг</string>
+    <string name="ex_2">Разведение гантелей</string>
+    <string name="details_2">3 подхода * 12 повторений | Вес: 20 кг</string>
+    <string name="ex_3">Отжимания на брусьях</string>
+    <string name="details_3">4 подхода * 15 повторений | Вес: +15 кг</string>
+
+    <string name="ex_back_1">Подтягивания широким хватом</string>
+    <string name="details_back_1">4 подхода × 12 повторений | Вес: собственный</string>
+    <string name="ex_back_2">Тяга штанги в наклоне</string>
+    <string name="details_back_2">4 подхода × 10 повторений | Вес: 70 кг</string>
+    <string name="ex_back_3">Становая тяга (Рекорд)</string>
+    <string name="details_back_3">3 подхода × 8 повторений | Вес: 120 кг</string>
+
+    <string name="ex_legs_1">Приседания со штангой</string>
+    <string name="details_legs_1">4 подхода × 10 повторений | Вес: 100 кг</string>
+    <string name="ex_legs_2">Жим ногами в тренажёре</string>
+    <string name="details_legs_2">4 подхода × 12 повторений | Вес: 160 кг</string>
+    <string name="ex_legs_3">Выпады с гантелями (Рекорд)</string>
+    <string name="details_legs_3">3 подхода × 12 повторений | Вес: 24 кг</string>
+
+    <string name="btn_share">Поделиться</string>
+    <string name="btn_export">Экспорт</string>
+    <string name="btn_about">О программе</string>
+
+    <string name="dialog_export_title">Экспорт тренировок</string>
+    <string name="dialog_export_message">Сохранить дневник тренировок в файл?</string>
+
+    <string name="about_title">О приложении</string>
+    <string name="about_description">Дневник тренировок v1.0.\nПозволяет вести учет упражнений, подходов, рабочих весов и дат занятий.</string>
+</resources>
